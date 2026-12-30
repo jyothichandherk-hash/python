@@ -15,3 +15,5 @@ print("Subject:", student["subject"])
 print("Marks:", student["marks"])
 print("Calls:", student["calls"])
 print("Status:", student["status"])
+
+print("Status1:", student["status"])
