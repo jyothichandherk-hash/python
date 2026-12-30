@@ -1,0 +1,16 @@
+# Create a shopping list
+shopping_list = ["Rice", "Milk", "Sugar", "Oil"]
+
+# Display shopping list
+print("Shopping List:", shopping_list)
+
+# Add a product
+shopping_list.append("Bread")
+print("After Adding:", shopping_list)
+
+# Remove a product
+shopping_list.remove("Sugar")
+print("After Removing:", shopping_list)
+
+# Display final list
+print("Final Shopping List:", shopping_list)
